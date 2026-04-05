@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Saira+Stencil:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    box-sizing: border-box;
+    padding:0;
+    margin:0;
+    font-family: "Playfair Display", serif;
+}
+#menus-my{
+    position: sticky;
+    top:0;
+    left:0;
+    z-index: 100;
+    padding:20px 64px;
+    background-color: black;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+}
+.navbar .heading-my{
+    font-size: 25px;
+    font-weight: 800;
+    color:greenyellow !important;
+}
+#navbarSupportedContent a{
+  color:#fff;
+  font-weight:700;
+  font-size: 15px;
+  border-bottom: 2px solid transparent;
+}
+#navbarSupportedContent a:hover{
+   border-bottom: 2px solid greenyellow;   
+}
+#navbarSupportedContent button{
+    background-color: greenyellow;
+    border-radius: 15px;
+
+}
+section{
+    width:100%;
+    min-height: 100vh;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+}
+#home-my{
+    background: url(assests/bg-species.jpg);
+    background-size:cover;
+    background-position: center;
+    flex-direction: column;
+}
+#home-my h1{
+    color:#000;
+    font-size: 65px;
+    letter-spacing: 3px;
+    font-family:'Times New Roman', Times, serif;
+    
+    text-shadow: 0px 1px 0px #090707,
+    0px 2px 0px #464545,
+    0px 3px 0px #464545,
+    0px 4px 0px #464545,
+    0px 5px 0px #464545,
+    0px 6px 0px #464545,
+    0px 7px 0px #464545;
+}
+#home-my p{
+    font-size: 28px;
+    color:#000000;
+}
+#home-my .input-group{
+    width:45%;
+    height:40px;
+}
+.signin{
+    background:rgb(150, 247, 4) !important ;
+    color:black !important;
+    font-weight: 600;
+}
+/* About*/
+#About-my{
+    background-color: rgba(197, 209, 179, 0.236);
+}
+#About-my h1{
+    font-weight: 800;
+    font-size: 55px;
+}
+/*Product*/
+#Product-my{
+    background-color: rgb(179, 190, 164);
+}
+#Product-my h1{
+    font-size:50px;
+    font-weight:700;
+    letter-spacing: 2px;
+}
+#Product-my img{
+    width:200px;
+    height:200px;
+   
+}
+
+.card{
+    width:250px;
+    height:350px;
+    box-shadow: rgba(89, 99, 90, 0.2) 0px 10px 14px,
+     rgba(103, 178, 99, 0.3) 0px 17px 23px -13px,
+      rgba(94, 163, 54, 0.2) 0px -13px 10px inset;
+    overflow:hidden;
+    border-radius:20px !important;
+    align-items:center;
+    justify-content: center;
+    margin:20px 35px;
+    transition: 0.3s;
+}
+.card:hover{
+    box-shadow:inset 5px 5px 10px rgba(195, 185, 185, 0.2),
+          inset -4px -4px 10px rgb(97, 199, 94);
+           transition:0.3s;
+}
+/* Contact */
+#Contact-my img{
+    width:100%;
+    height:100%;
+}
+.box{
+    width:80%;
+    margin-top:10px;
+    background-color: rgba(69, 240, 7, 0.156);
+    margin-bottom:0;
+}
+form{
+    display:flex;
+    flex-direction: column;
+}
+form input,
+form textarea{
+    margin:10px 0;
+}
+
+footer{
+    background-color:black;
+    padding-top:50px;
+    color:#fff;
+    /*display: flex;
+    align-items: center;
+    justify-content: space-between;*/
+}
+/*.container{
+    display:flex;
+    justify-content:center;
+    margin:auto;
+    width:1140px
+}*/
+.footer{
+    width:12px;
+}
+footer h3{
+    font-size:28px;
+    margin:12px;
+    color:rgb(94, 233, 122);
+    text-align:center;
+}
+.footer-content ul,p{
+    text-align: center;
+
+    padding:7px;
+} 
+.footer-content ul li,
+.footer-content a{
+    text-decoration: none;
+    list-style-type: none;
+    
+}
+
